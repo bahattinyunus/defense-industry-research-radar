@@ -373,3 +373,7 @@ Detaylı kriterler için **[CONTRIBUTING.md](CONTRIBUTING.md)** dosyasını okuy
 ---
 
 > **Not:** Sistem mimarlığına veya derin mühendislik çözümlerine giden yol sadece büyük şirketlerin kurumsal koridorlarından geçmez. Bazen 50 kişilik bir şirketteki sorumluluk, bir devin içindeki tek bir modüle sıkışıp kalmaktan çok daha hızlı tecrübe kazandırır.
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
