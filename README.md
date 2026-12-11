@@ -374,6 +374,14 @@ Detaylı kriterler için **[CONTRIBUTING.md](CONTRIBUTING.md)** dosyasını okuy
 
 > **Not:** Sistem mimarlığına veya derin mühendislik çözümlerine giden yol sadece büyük şirketlerin kurumsal koridorlarından geçmez. Bazen 50 kişilik bir şirketteki sorumluluk, bir devin içindeki tek bir modüle sıkışıp kalmaktan çok daha hızlı tecrübe kazandırır.
 
+<!-- ARAT-DYNAMICS-BRAND -->
 <p align="center">
-  <sub>Design by <strong>Arat Dynamics</strong></sub>
+  <a href="https://github.com/ARAT-DYNAMICS">
+    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Software & Open Source" />
+  </a>
 </p>
+
+<p align="center">
+  <sub>Designed &amp; engineered by <strong><a href="https://github.com/ARAT-DYNAMICS">Arat Dynamics</a></strong> · Bahattin Yunus ÇETİN</sub>
+</p>
+<!-- /ARAT-DYNAMICS-BRAND -->
